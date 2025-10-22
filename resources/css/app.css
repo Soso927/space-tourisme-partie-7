@@ -1,0 +1,24 @@
+/* resources/css/app.css */
+
+/* 1) Tailwind doit venir en premier */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 2) Styles de base (optionnels) */
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply bg-black text-white;
+  }
+}
+
+/* 3) Helpers de polices (les fonts sont chargées dans layouts/app.blade.php) */
+@layer utilities {
+  .font-bellefair { font-family: 'Bellefair', serif; }
+  .font-barlow { font-family: 'Barlow', sans-serif; }
+  .font-barlow-condensed { font-family: 'Barlow Condensed', sans-serif; }
+}
